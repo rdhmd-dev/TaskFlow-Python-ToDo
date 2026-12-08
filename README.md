@@ -29,7 +29,7 @@ TaskFlow is a simple, beginner-friendly task management application developed us
 
 1. Clone this repository:
 
-   `git clone YOUR_GITHUB_REPOSITORY_URL`
+   git clone https://github.com/rdhmd-dev/TaskFlow-Python-ToDo.git
 
 2. Open the project directory.
 
